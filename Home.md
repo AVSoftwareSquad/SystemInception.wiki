@@ -24,3 +24,10 @@ ___**Requirements**___
 * Downloaded files will be stored in an isolated partition until deemed safe. --- Real-time Protection
 * Keylogger protection will encrypt inputs and decrypt them for safe applications. --- Enable Keylogger Protection
 * Webcam activity is silently logged. --- Webcam Log Check.
+
+
+___**Goals**___
+
+**Business Goals**
+* BUS-USE || Provide easy to use anti-virus software that gives insight into how it works
+* BUS-LRN || Develop our team's skills and knowledge in windows security and anti-virus technology
