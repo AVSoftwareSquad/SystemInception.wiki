@@ -10,7 +10,7 @@
 * **Notify Users** ---->  A _user_ can notify other users if they are hit by an unknown virus
 * **Webcam Log Check** ----> A _user_ can check the webcam log to view recent activity
 * **Toggle Keylogger Protection** ---->  A _user_ can toggle whether keyboard protection is enabled or disabled
-
+_________________________________________________________________________________________________________
 * **Raise User Privileges** ----> An _admin user_ can raise a _user_ to administrator status
 * **Add Virus ID** ----> An _admin user_ can add a virus ID to the virus list
 * **Remove Virus ID** ----> An _admin user_ can remove a virus ID from the virus list
