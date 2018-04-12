@@ -7,7 +7,7 @@
 * **Single File Scan** ----> A _user _can select a file from windows file explorer to scan for viruses
 * **Scan Machine** -----> A _user_ can scan the  entire file system on the machine for viruses
 * **Add Details** -----> A _user_ can add details of a virus they found that was not on the known virus list
-* **Notify Users** ---->  A _user_ can notify other users if they are hit by an unkown virus
+* **Notify Users** ---->  A _user_ can notify other users if they are hit by an unknown virus
 * **Webcam Log Check** ----> A _user_ can check the webcam log to view recent activity
 * **Toggle Keylogger Protection** ---->  A _user_ can toggle whether keyboard protection is enabled or disabled
 
