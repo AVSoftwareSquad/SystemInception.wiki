@@ -1,29 +1,32 @@
 Determining NOP:
 
 **Screens**
-Keylogger Protection	Simple(1)
 
-Single File Scan	Simple(1) + Additional four screens: Type of scan, scan, results, and quarantine. 1 + 4 = 5
+Keylogger Protection ---> Simple(1)
 
-Webcam Log Check	Simple(1)
+Single File Scan ---> Simple(1) + Additional four screens: Type of scan, scan, results, and quarantine. 1 + 4 = 5
 
-Notify Users	        Simple(1)
+Webcam Log Check ---> Simple(1)
 
-Add/View Description	Simple(1)
+Notify Users ---> Simple(1)
 
-Raise User Privileges	Simple(1)
+Add/View Description ---> Simple(1)
 
-Add Known Viruses	Simple(1)
+Raise User Privileges ---> Simple(1)
 
-Realtime Protection	Simple(1)
+Add Known Viruses ---> Simple(1)
+
+Realtime Protection ---> Simple(1)
 
 **Reports**
-None	                0
+
+None
 
 **3GL Components**
-Server Side (md5 Comparisons) – 2 Components	Difficult(10) * 2 = 20
 
+Server Side (md5 Comparisons) – 2 Components --- > Difficult(10) * 2 = 20
 
+***************
 Effort Estimate:
 
 Effort = (32 x (1 – 0/100))/13 = **2.46 Person Months**
@@ -35,3 +38,5 @@ Calendar Estimate:
 80/140 = 0.57
 
 Months = 2.46 x 1/0.57 = **4.32 Months**
+
+***
