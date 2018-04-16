@@ -33,14 +33,14 @@ Effort = (32 x (1 – 0/100))/13 = **2.46 Person Months**
 
 Calendar Estimate:
 
-- Assume we can each work 5hr/week.
+- Assume we can each work 12hr/week.
 
-- 5 hours x 4 weeks = 20 x 4 people = 80hr/month
+- 12 hours x 4 weeks = 48 x 4 people = 192hr/month
 
 - There are 140 hours in a standard person month.
 
-80/140 = 0.57
+192/140 = 0.57
 
-Months = 2.46 x 1/0.57 = **4.32 Months**
+Months = 2.46 x 1/1.37 = **1.80 Months**
 
 ***
