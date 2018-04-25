@@ -44,3 +44,9 @@ Calendar Estimate:
 Months = 2.46 x 1/1.37 = **1.80 Months**
 
 ***
+
+**Technology Plan**
+***
+![](https://i.imgur.com/YXwgwsu.png)
+![](https://i.imgur.com/z0jQRAw.png)
+![](https://i.imgur.com/DowcFE2.png)
